@@ -51,16 +51,16 @@ const IntegrationCard = ({ app }) => {
 
 export const AppsIntegrationSection = () => {
   const features = [
-    'Preloaded App\'s',
-    'Social Media Leads',
-    'Google Sheet',
-    '3rd Party App\'s Integration'
+    'Pre-built Connectors',
+    'Social Media Channels',
+    'Spreadsheet Sync',
+    'Custom API Support'
   ];
 
   return (
     <section className="py-24 bg-gradient-to-b from-white to-emerald-50/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
           {/* Left Content */}
           <div>
@@ -71,12 +71,12 @@ export const AppsIntegrationSection = () => {
 
             {/* Title */}
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-              Single Click 3rd Party Apps Integration, Facebook Ads, Instagram Ads, Google Ads etc.
+              Connect All Your Marketing Channels in One Click
             </h2>
 
             {/* Description */}
             <p className="text-gray-600 leading-relaxed mb-8 text-lg">
-              Integrating third-party apps like Facebook Ads, Instagram Ads, Google Ads, and other platforms with the WhatsApp Official API involves a few key steps, since WhatsApp doesn't natively support direct integration with these ad platforms. However, you can achieve the integration with the help of certain tools, third-party services, and custom development.
+              Seamlessly integrate your favorite platforms including Facebook Ads, Instagram, Google Ads, LinkedIn, and more with WAOS. Our pre-built connectors eliminate complex setup processes, allowing you to centralize all your lead sources and automate customer engagement across every channel.
             </p>
 
             {/* Feature Tags */}
@@ -93,56 +93,72 @@ export const AppsIntegrationSection = () => {
             </div>
           </div>
 
-          {/* Right - Tablet Mockup */}
+          {/* Right - Desktop Mockup */}
           <div className="relative">
-            {/* Tablet Frame */}
-            <div className="relative bg-gray-800 rounded-[2rem] p-3 shadow-2xl mx-auto max-w-lg">
-              {/* Tablet Screen */}
-              <div className="bg-gray-100 rounded-[1.5rem] overflow-hidden">
-                {/* Browser Header */}
-                <div className="bg-white px-4 py-2 border-b border-gray-200 flex items-center gap-2">
-                  <div className="flex gap-1.5">
-                    <div className="w-2.5 h-2.5 rounded-full bg-red-400" />
-                    <div className="w-2.5 h-2.5 rounded-full bg-yellow-400" />
-                    <div className="w-2.5 h-2.5 rounded-full bg-green-400" />
-                  </div>
-                  <div className="flex-1 bg-gray-100 rounded-md px-3 py-1 text-xs text-gray-500 ml-2">
-                    Dashboard → Integration
-                  </div>
-                </div>
-
-                {/* Dashboard Content */}
-                <div className="bg-gray-50 p-4">
-                  {/* Dashboard Header */}
-                  <div className="mb-4">
-                    <h3 className="text-lg font-bold text-gray-900">Integration</h3>
-                    <p className="text-xs text-gray-500">Configure and manage your app integrations</p>
+            {/* Desktop Monitor Frame */}
+            <div className="relative mx-auto max-w-2xl">
+              {/* Monitor Screen */}
+              <div className="bg-gray-800 rounded-xl p-2 shadow-2xl">
+                {/* Screen */}
+                <div className="bg-gray-100 rounded-lg overflow-hidden">
+                  {/* Browser Header */}
+                  <div className="bg-white px-4 py-2.5 border-b border-gray-200 flex items-center gap-3">
+                    <div className="flex gap-1.5">
+                      <div className="w-3 h-3 rounded-full bg-red-400" />
+                      <div className="w-3 h-3 rounded-full bg-yellow-400" />
+                      <div className="w-3 h-3 rounded-full bg-green-400" />
+                    </div>
+                    <div className="flex-1 bg-gray-100 rounded-md px-4 py-1.5 text-sm text-gray-500 ml-2 flex items-center gap-2">
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                      </svg>
+                      app.waos.com/dashboard/integrations
+                    </div>
                   </div>
 
-                  {/* Search Bar */}
-                  <div className="bg-white rounded-lg border border-gray-200 px-3 py-2 mb-4 flex items-center">
-                    <svg className="w-4 h-4 text-gray-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                    </svg>
-                    <span className="text-xs text-gray-400">Search</span>
-                  </div>
+                  {/* Dashboard Content */}
+                  <div className="bg-gray-50 p-5">
+                    {/* Dashboard Header */}
+                    <div className="flex items-center justify-between mb-5">
+                      <div>
+                        <h3 className="text-xl font-bold text-gray-900">Integration Hub</h3>
+                        <p className="text-sm text-gray-500">Manage all your connected apps and services</p>
+                      </div>
+                      <button className="px-4 py-2 bg-emerald-500 text-white text-sm font-medium rounded-lg hover:bg-emerald-600 transition-colors">
+                        + Add New
+                      </button>
+                    </div>
 
-                  {/* Integration Grid */}
-                  <div className="grid grid-cols-2 gap-3">
-                    {integrationApps.slice(0, 8).map((app, index) => (
-                      <IntegrationCard key={index} app={app} />
-                    ))}
+                    {/* Search Bar */}
+                    <div className="bg-white rounded-lg border border-gray-200 px-4 py-2.5 mb-5 flex items-center">
+                      <svg className="w-5 h-5 text-gray-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                      </svg>
+                      <span className="text-sm text-gray-400">Search integrations...</span>
+                    </div>
+
+                    {/* Integration Grid */}
+                    <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
+                      {integrationApps.slice(0, 8).map((app, index) => (
+                        <IntegrationCard key={index} app={app} />
+                      ))}
+                    </div>
                   </div>
                 </div>
               </div>
 
-              {/* Tablet Home Button */}
-              <div className="absolute bottom-1 left-1/2 -translate-x-1/2 w-16 h-1 bg-gray-600 rounded-full" />
+              {/* Monitor Stand */}
+              <div className="flex justify-center mt-2">
+                <div className="w-24 h-6 bg-gray-700 rounded-b-lg" />
+              </div>
+              <div className="flex justify-center">
+                <div className="w-40 h-3 bg-gray-600 rounded-b-xl" />
+              </div>
             </div>
 
             {/* Decorative Elements */}
-            <div className="absolute -z-10 top-8 left-8 w-full h-full bg-emerald-200/30 rounded-[2rem]" />
-            <div className="absolute -z-20 top-16 left-16 w-full h-full bg-emerald-100/30 rounded-[2rem]" />
+            <div className="absolute -z-10 top-8 -right-4 w-full h-full bg-emerald-200/30 rounded-xl" />
+            <div className="absolute -z-20 top-16 -right-8 w-full h-full bg-emerald-100/30 rounded-xl" />
           </div>
         </div>
       </div>
