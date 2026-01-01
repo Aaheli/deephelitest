@@ -47,7 +47,7 @@ export const Header = () => {
               <MessageCircle className="w-5 h-5 text-white" />
             </div>
             <span className="text-xl font-bold text-gray-900 transition-colors duration-300"
-            }`}>
+            }>
               {companyInfo.name}
             </span>
           </a>
@@ -59,9 +59,7 @@ export const Header = () => {
                 key={link.name}
                 href={link.href}
                 onClick={(e) => scrollToSection(e, link.href)}
-                className={`text-sm font-medium transition-colors duration-300 hover:text-emerald-500 ${
-                  isScrolled ? 'text-gray-700' : 'text-white/90'
-                }`}
+                className="text-sm font-medium text-gray-700 transition-colors duration-300 hover:text-emerald-500"
               >
                 {link.name}
               </a>
@@ -84,9 +82,9 @@ export const Header = () => {
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? (
-              <X className={`w-6 h-6 ${isScrolled ? 'text-gray-900' : 'text-white'}`} />
+              <X className="w-6 h-6 text-gray-900" />
             ) : (
-              <Menu className={`w-6 h-6 ${isScrolled ? 'text-gray-900' : 'text-white'}`} />
+              <Menu className="w-6 h-6 text-gray-900" />
             )}
           </button>
         </div>
