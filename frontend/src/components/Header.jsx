@@ -46,8 +46,7 @@ export const Header = () => {
             <div className="w-10 h-10 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-xl flex items-center justify-center shadow-lg group-hover:shadow-emerald-500/30 transition-shadow duration-300">
               <MessageCircle className="w-5 h-5 text-white" />
             </div>
-            <span className="text-xl font-bold text-gray-900 transition-colors duration-300"
-            }>
+            <span className="text-xl font-bold text-gray-900 transition-colors duration-300">
               {companyInfo.name}
             </span>
           </a>
