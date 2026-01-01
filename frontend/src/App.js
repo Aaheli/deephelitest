@@ -19,6 +19,7 @@ const LandingPage = () => {
       <main>
         <HeroSection />
         <FeaturesSection />
+        <UseCasesSection />
         <TestimonialsSection />
         <PricingSection />
         <FAQSection />
