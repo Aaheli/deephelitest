@@ -7,6 +7,7 @@ import { HeroSection } from './components/HeroSection';
 import { FeaturesSection } from './components/FeaturesSection';
 import { WhyWAOSSection } from './components/WhyWAOSSection';
 import { KeyFeaturesSection } from './components/KeyFeaturesSection';
+import { AppsIntegrationSection } from './components/AppsIntegrationSection';
 import { UseCasesSection } from './components/UseCasesSection';
 import { PricingSection } from './components/PricingSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
