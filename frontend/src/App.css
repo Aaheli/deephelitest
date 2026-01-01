@@ -81,11 +81,3 @@ input:focus, textarea:focus, button:focus {
 .animate-float {
   animation: float 3s ease-in-out infinite;
 }
-
-/* Gradient text helper */
-.gradient-text {
-  background: linear-gradient(135deg, #10b981, #14b8a6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
