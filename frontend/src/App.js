@@ -21,6 +21,7 @@ const LandingPage = () => {
       <main>
         <HeroSection />
         <FeaturesSection />
+        <WhyWAOSSection />
         <KeyFeaturesSection />
         <UseCasesSection />
         <TestimonialsSection />
