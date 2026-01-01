@@ -24,6 +24,7 @@ const LandingPage = () => {
         <FeaturesSection />
         <WhyWAOSSection />
         <KeyFeaturesSection />
+        <AppsIntegrationSection />
         <UseCasesSection />
         <TestimonialsSection />
         <PricingSection />
