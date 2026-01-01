@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAOS - WhatsApp Operating System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+        html { scroll-behavior: smooth; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        .animate-float-delayed { animation: float 3s ease-in-out infinite; animation-delay: 0.5s; }
+        .animate-float-delayed-2 { animation: float 3s ease-in-out infinite; animation-delay: 1s; }
+    </style>
+</head>
+<body class="bg-white">
+
+<!-- HEADER -->
+<header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/80 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-xl flex items-center justify-center shadow-lg">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                    </svg>
+                </div>
+                <span class="text-xl font-bold text-gray-900">WAOS</span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#features" class="text-sm font-medium text-gray-700 hover:text-emerald-500 transition-colors">Features</a>
+                <a href="#pricing" class="text-sm font-medium text-gray-700 hover:text-emerald-500 transition-colors">Pricing</a>
+                <a href="#faq" class="text-sm font-medium text-gray-700 hover:text-emerald-500 transition-colors">FAQ</a>
+                <a href="#contact" class="text-sm font-medium text-gray-700 hover:text-emerald-500 transition-colors">Contact</a>
+            </nav>
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#contact" class="px-6 py-2.5 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-medium rounded-lg shadow-lg hover:shadow-emerald-500/30 transition-all duration-300">Get Started Free</a>
+            </div>
+            <button id="mobileMenuBtn" class="md:hidden p-2">
+                <svg class="w-6 h-6 text-gray-900" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <div id="mobileMenu" class="hidden md:hidden bg-white rounded-2xl shadow-xl mt-2 p-4 absolute left-4 right-4">
+            <nav class="flex flex-col gap-2">
+                <a href="#features" class="text-gray-700 hover:text-emerald-500 hover:bg-emerald-50 px-4 py-3 rounded-lg">Features</a>
+                <a href="#pricing" class="text-gray-700 hover:text-emerald-500 hover:bg-emerald-50 px-4 py-3 rounded-lg">Pricing</a>
+                <a href="#faq" class="text-gray-700 hover:text-emerald-500 hover:bg-emerald-50 px-4 py-3 rounded-lg">FAQ</a>
+                <a href="#contact" class="text-gray-700 hover:text-emerald-500 hover:bg-emerald-50 px-4 py-3 rounded-lg">Contact</a>
+                <a href="#contact" class="mt-2 px-6 py-3 bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-medium rounded-lg text-center">Get Started Free</a>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="relative min-h-screen bg-gradient-to-br from-slate-50 via-white to-emerald-50 overflow-hidden pt-24 pb-12">
+    <div class="absolute inset-0 opacity-50" style="background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik0zNiAxOGMtOS45NDEgMC0xOCA4LjA1OS0xOCAxOHM4LjA1OSAxOCAxOCAxOCAxOC04LjA1OSAxOC0xOC04LjA1OS0xOC0xOC0xOHptMCAzMmMtNy43MzIgMC0xNC02LjI2OC0xNC0xNHM2LjI2OC0xNCAxNC0xNCAxNCA2LjI2OCAxNCAxNC02LjI2OCAxNC0xNCAxNHoiIGZpbGw9IiMwMDAiIGZpbGwtb3BhY2l0eT0iLjAyIi8+PC9nPjwvc3ZnPg==')"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Left Side - Image -->
+            <div class="relative order-2 lg:order-1">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-br from-emerald-400/20 to-teal-500/20 rounded-full blur-3xl scale-110"></div>
+                    <div class="relative z-10">
+                        <img src="https://images.unsplash.com/flagged/photo-1570607008863-da87b9deefa7?w=600&h=700&fit=crop&crop=faces" alt="Professional businesswoman" class="w-full max-w-md mx-auto rounded-3xl shadow-2xl object-cover" style="height: 500px;">
+                        <!-- Floating Badge - Meta Verified -->
+                        <div class="absolute -left-4 top-8 bg-white rounded-2xl p-4 shadow-xl border border-gray-100 animate-float">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 font-medium">Meta Verified</p>
+                                    <p class="text-sm font-bold text-gray-900">Official API</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Floating Badge - Free Mobile App -->
+                        <div class="absolute -right-4 top-1/3 bg-white rounded-2xl p-4 shadow-xl border border-gray-100 animate-float-delayed">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs text-gray-500 font-medium">FREE</p>
+                                    <p class="text-sm font-bold text-gray-900">Mobile App</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Floating WhatsApp Chat Preview -->
+                        <div class="absolute -right-8 bottom-12 bg-white rounded-2xl p-4 shadow-xl border border-gray-100 max-w-[200px] animate-float-delayed-2">
+                            <div class="flex items-center gap-2 mb-3">
+                                <div class="w-8 h-8 bg-emerald-500 rounded-full flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                                </div>
+                                <span class="text-sm font-semibold text-gray-900">WhatsApp</span>
+                            </div>
+                            <div class="bg-emerald-50 rounded-lg p-2 text-xs text-gray-700">"Hi! Thanks for your inquiry. How can we help?"</div>
+                        </div>
+                        <!-- Social Integration Icons -->
+                        <div class="absolute -left-8 bottom-20 bg-white rounded-2xl p-3 shadow-xl border border-gray-100">
+                            <div class="flex gap-2">
+                                <div class="w-10 h-10 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-gray-100 cursor-pointer"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="w-5 h-5"></div>
+                                <div class="w-10 h-10 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-gray-100 cursor-pointer"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" class="w-5 h-5"></div>
+                                <div class="w-10 h-10 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-gray-100 cursor-pointer"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="w-5 h-5"></div>
+                                <div class="w-10 h-10 bg-gray-50 rounded-lg flex items-center justify-center hover:bg-gray-100 cursor-pointer"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" class="w-5 h-5"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Right Side - Content -->
+            <div class="order-1 lg:order-2 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-emerald-100 border border-emerald-200 rounded-full px-4 py-2 mb-6">
+                    <div class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+                    <span class="text-emerald-700 text-sm font-semibold">Official Meta Business Partner</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                    <span class="text-emerald-600">WhatsApp</span> Official API
+                    <span class="block mt-2">with CRM & Lead</span>
+                    <span class="block mt-2">Management</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-600 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                    Transform your customer communication with Meta's official WhatsApp Business API. Get started today and receive a <span class="text-emerald-600 font-semibold">FREE professional website</span> for your business.
+                </p>
+                <div class="flex flex-wrap justify-center lg:justify-start gap-4 mb-8">
+                    <div class="flex items-center gap-2 text-gray-700"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span class="text-sm font-medium">Official Meta API</span></div>
+                    <div class="flex items-center gap-2 text-gray-700"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span class="text-sm font-medium">Free Website</span></div>
+                    <div class="flex items-center gap-2 text-gray-700"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span class="text-sm font-medium">CRM Included</span></div>
+                    <div class="flex items-center gap-2 text-gray-700"><svg class="w-5 h-5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span class="text-sm font-medium">24/7 Support</span></div>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 mb-10">
+                    <a href="#contact" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-lg font-medium rounded-xl shadow-xl hover:shadow-emerald-500/30 transition-all duration-300">
+                        Get Started Free
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    </a>
+                    <a href="#features" class="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-gray-300 text-gray-700 hover:bg-gray-50 hover:border-emerald-500 hover:text-emerald-600 text-lg font-medium rounded-xl transition-all duration-300">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Watch Demo
+                    </a>
+                </div>
+                <div class="flex flex-wrap justify-center lg:justify-start gap-8">
+                    <div class="text-center lg:text-left"><div class="text-2xl sm:text-3xl font-bold text-emerald-600">10M+</div><div class="text-sm text-gray-500">Messages Sent</div></div>
+                    <div class="text-center lg:text-left"><div class="text-2xl sm:text-3xl font-bold text-emerald-600">5,000+</div><div class="text-sm text-gray-500">Happy Clients</div></div>
+                    <div class="text-center lg:text-left"><div class="text-2xl sm:text-3xl font-bold text-emerald-600">99.9%</div><div class="text-sm text-gray-500">Uptime</div></div>
+                </div>
+            </div>
+        </div>
+        <!-- Integration Logos -->
+        <div class="mt-16 pt-12 border-t border-gray-200">
+            <p class="text-center text-gray-500 text-sm mb-8">Trusted integrations with leading platforms</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 sm:gap-12 opacity-70">
+                <span class="text-lg font-semibold text-gray-400 hover:text-gray-600 transition-colors">Facebook</span>
+                <span class="text-lg font-semibold text-gray-400 hover:text-gray-600 transition-colors">Instagram</span>
+                <span class="text-lg font-semibold text-gray-400 hover:text-gray-600 transition-colors">WhatsApp</span>
+                <span class="text-lg font-semibold text-gray-400 hover:text-gray-600 transition-colors">LinkedIn</span>
+                <span class="text-lg font-semibold text-gray-400 hover:text-gray-600 transition-colors">Shopify</span>
+            </div>
+        </div>
+    </div>
+    <div class="absolute top-20 right-10 w-32 h-32 bg-emerald-200/30 rounded-full blur-2xl"></div>
+    <div class="absolute bottom-20 left-10 w-40 h-40 bg-teal-200/30 rounded-full blur-2xl"></div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section id="features" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <span class="inline-block text-emerald-600 font-semibold text-sm uppercase tracking-wider mb-4">Why Choose WAOS</span>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-6">Everything You Need to<span class="block text-emerald-600">Supercharge Communication</span></h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">Get all the tools and features you need to connect with customers on WhatsApp at scale, plus a free website for your business.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Feature 1 -->
+            <div class="group relative p-8 rounded-3xl bg-gray-50 hover:bg-gradient-to-br hover:from-emerald-50 hover:to-teal-50 border border-gray-100 hover:border-emerald-200 transition-all duration-500 hover:shadow-xl hover:shadow-emerald-100/50">
+                <div class="w-14 h-14 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:shadow-emerald-500/30 transition-shadow duration-300 group-hover:scale-110 transform">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors duration-300">Official Meta Partnership</h3>
+                <p class="text-gray-600 leading-relaxed">Direct access to WhatsApp Business API through our verified Meta partnership. Reliable, secure, and fully compliant.</p>
+                <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+            </div>
+            <!-- Feature 2 -->
+            <div class="group relative p-8 rounded-3xl bg-gray-50 hover:bg-gradient-to-br hover:from-emerald-50 hover:to-teal-50 border border-gray-100 hover:border-emerald-200 transition-all duration-500 hover:shadow-xl hover:shadow-emerald-100/50">
+                <div class="w-14 h-14 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:shadow-emerald-500/30 transition-shadow duration-300 group-hover:scale-110 transform">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors duration-300">Bulk Messaging</h3>
+                <p class="text-gray-600 leading-relaxed">Send thousands of personalized messages to your customers instantly. Perfect for promotions, updates, and announcements.</p>
+                <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+            </div>
+            <!-- Feature 3 -->
+            <div class="group relative p-8 rounded-3xl bg-gray-50 hover:bg-gradient-to-br hover:from-emerald-50 hover:to-teal-50 border border-gray-100 hover:border-emerald-200 transition-all duration-500 hover:shadow-xl hover:shadow-emerald-100/50">
+                <div class="w-14 h-14 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:shadow-emerald-500/30 transition-shadow duration-300 group-hover:scale-110 transform">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors duration-300">Chatbot Integration</h3>
+                <p class="text-gray-600 leading-relaxed">Automate customer support with intelligent chatbots. Available 24/7 to handle inquiries and boost engagement.</p>
+                <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+            </div>
+            <!-- Feature 4 -->
+            <div class="group relative p-8 rounded-3xl bg-gray-50 hover:bg-gradient-to-br hover:from-emerald-50 hover:to-teal-50 border border-gray-100 hover:border-emerald-200 transition-all duration-500 hover:shadow-xl hover:shadow-emerald-100/50">
+                <div class="w-14 h-14 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:shadow-emerald-500/30 transition-shadow duration-300 group-hover:scale-110 transform">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors duration-300">Multi-Agent Support</h3>
+                <p class="text-gray-600 leading-relaxed">Enable your entire team to manage conversations from a single dashboard. Perfect for growing businesses.</p>
+                <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+            </div>
+            <!-- Feature 5 -->
+            <div class="group relative p-8 rounded-3xl bg-gray-50 hover:bg-gradient-to-br hover:from-emerald-50 hover:to-teal-50 border border-gray-100 hover:border-emerald-200 transition-all duration-500 hover:shadow-xl hover:shadow-emerald-100/50">
+                <div class="w-14 h-14 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:shadow-emerald-500/30 transition-shadow duration-300 group-hover:scale-110 transform">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors duration-300">Analytics Dashboard</h3>
+                <p class="text-gray-600 leading-relaxed">Track message delivery, read rates, and customer engagement with comprehensive real-time analytics.</p>
+                <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+            </div>
+            <!-- Feature 6 -->
+            <div class="group relative p-8 rounded-3xl bg-gray-50 hover:bg-gradient-to-br hover:from-emerald-50 hover:to-teal-50 border border-gray-100 hover:border-emerald-200 transition-all duration-500 hover:shadow-xl hover:shadow-emerald-100/50">
+                <div class="w-14 h-14 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:shadow-emerald-500/30 transition-shadow duration-300 group-hover:scale-110 transform">
+                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-emerald-700 transition-colors duration-300">FREE Website Included</h3>
+                <p class="text-gray-600 leading-relaxed">Don't have a website? We'll build a professional website for your business completely FREE with any plan.</p>
+                <div class="absolute bottom-0 left-8 right-8 h-1 bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left"></div>
+            </div>
+        </div>
+        <!-- Free Website Highlight -->
+        <div class="mt-16 p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-emerald-600 to-teal-700 text-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+            <div class="absolute bottom-0 left-0 w-48 h-48 bg-white/10 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
+                <div>
+                    <h3 class="text-2xl sm:text-3xl font-bold mb-2">No Website? No Problem!</h3>
+                    <p class="text-emerald-100 text-lg">Get a FREE professional website for your business with any WAOS plan. We've got you covered.</p>
+                </div>
+                <svg class="w-24 h-24 text-white/20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+            </div>
+        </div>
+    </div>
+</section>
