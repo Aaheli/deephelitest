@@ -376,3 +376,160 @@
         </div>
     </div>
 </section>
+
+<!-- KEY FEATURES SECTION -->
+<section class="py-16 sm:py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8 sm:mb-12">
+            <span class="inline-block text-emerald-600 font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4">Key Features</span>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6">WAOS powerful features</h2>
+            <p class="text-sm sm:text-base md:text-lg text-gray-600 max-w-2xl mx-auto">Features businesses love and rely on every day</p>
+        </div>
+        <!-- Scrollable Tabs for Mobile -->
+        <div class="tabs-scroll mb-8 sm:mb-12 justify-start sm:justify-center">
+            <button onclick="showKeyFeature('connect')" id="tab-connect" class="key-feature-tab flex items-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-emerald-600 text-white border-emerald-600 shadow-lg whitespace-nowrap">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
+                <div class="text-left"><div class="font-semibold text-xs sm:text-sm">Connect & Setup</div></div>
+            </button>
+            <button onclick="showKeyFeature('crm')" id="tab-crm" class="key-feature-tab flex items-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white text-gray-700 border-gray-200 whitespace-nowrap">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                <div class="text-left"><div class="font-semibold text-xs sm:text-sm">AI CRM</div></div>
+            </button>
+            <button onclick="showKeyFeature('automation')" id="tab-automation" class="key-feature-tab flex items-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white text-gray-700 border-gray-200 whitespace-nowrap">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                <div class="text-left"><div class="font-semibold text-xs sm:text-sm">Automations</div></div>
+            </button>
+            <button onclick="showKeyFeature('ai')" id="tab-ai" class="key-feature-tab flex items-center gap-2 sm:gap-3 px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all duration-300 bg-white text-gray-700 border-gray-200 whitespace-nowrap">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                <div class="text-left"><div class="font-semibold text-xs sm:text-sm">AI Assistant</div></div>
+            </button>
+        </div>
+        <!-- Feature Content -->
+        <div class="bg-white rounded-2xl sm:rounded-3xl border border-gray-200 shadow-xl overflow-hidden">
+            <div class="p-5 sm:p-8 lg:p-12">
+                <span id="feature-badge" class="inline-flex items-center px-3 sm:px-4 py-1 sm:py-1.5 bg-emerald-50 text-emerald-700 text-xs sm:text-sm font-medium rounded-full mb-4 sm:mb-6 border border-emerald-100">Connect and sync</span>
+                <h3 id="feature-title" class="text-xl sm:text-2xl md:text-3xl font-bold text-gray-900 mb-3 sm:mb-4 leading-tight">Quick, Hassle-Free Onboarding</h3>
+                <p id="feature-desc" class="text-sm sm:text-base text-gray-600 mb-4 sm:mb-6">Getting started with WAOS is effortless. Onboard on WhatsApp Business API in minutes.</p>
+                <p id="feature-long-desc" class="text-sm sm:text-base text-gray-700 leading-relaxed mb-6 sm:mb-8">From signup, WAOS's guided onboarding activates your CRM in clicks. Set up marketing channels, connect Meta and Google, and engage customers instantly.</p>
+                <div id="feature-tags" class="flex flex-wrap gap-2 sm:gap-3">
+                    <div class="flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 bg-gray-50 rounded-lg sm:rounded-xl border border-gray-200"><div class="w-4 h-4 sm:w-5 sm:h-5 bg-emerald-100 rounded-full flex items-center justify-center"><svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></div><span class="text-xs sm:text-sm font-medium text-gray-700">Connect Seamlessly</span></div>
+                    <div class="flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 bg-gray-50 rounded-lg sm:rounded-xl border border-gray-200"><div class="w-4 h-4 sm:w-5 sm:h-5 bg-emerald-100 rounded-full flex items-center justify-center"><svg class="w-2.5 h-2.5 sm:w-3 sm:h-3 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg></div><span class="text-xs sm:text-sm font-medium text-gray-700">Easy Onboarding</span></div>
+                </div>
+            </div>
+        </div>
+        <!-- Stats -->
+        <div class="mt-8 sm:mt-12 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6">
+            <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-gray-100 text-center"><div class="text-lg sm:text-2xl font-bold text-emerald-600 mb-1">99.9%</div><div class="text-xs sm:text-sm text-gray-500">Uptime</div></div>
+            <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-gray-100 text-center"><div class="text-lg sm:text-2xl font-bold text-emerald-600 mb-1">&lt;5min</div><div class="text-xs sm:text-sm text-gray-500">Setup</div></div>
+            <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-gray-100 text-center"><div class="text-lg sm:text-2xl font-bold text-emerald-600 mb-1">2000+</div><div class="text-xs sm:text-sm text-gray-500">Integrations</div></div>
+            <div class="bg-white rounded-xl sm:rounded-2xl p-4 sm:p-6 border border-gray-100 text-center"><div class="text-lg sm:text-2xl font-bold text-emerald-600 mb-1">24/7</div><div class="text-xs sm:text-sm text-gray-500">Support</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- APPS INTEGRATION -->
+<section class="py-16 sm:py-24 bg-gradient-to-b from-white to-emerald-50/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center lg:text-left mb-8 sm:mb-12">
+            <span class="inline-block text-emerald-600 font-bold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4">10+ APPS INTEGRATION</span>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6 leading-tight">Connect All Your Marketing Channels</h2>
+            <p class="text-sm sm:text-base md:text-lg text-gray-600 max-w-3xl mx-auto lg:mx-0">Seamlessly integrate Facebook Ads, Instagram, Google Ads, LinkedIn, and more with WAOS.</p>
+        </div>
+        <div class="flex flex-wrap gap-2 sm:gap-3 justify-center lg:justify-start mb-8 sm:mb-12">
+            <div class="flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 bg-white border border-gray-200 rounded-lg shadow-sm"><span class="w-2 h-2 bg-emerald-500 rounded-full"></span><span class="text-xs sm:text-sm font-medium text-gray-700">Pre-built Connectors</span></div>
+            <div class="flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 bg-white border border-gray-200 rounded-lg shadow-sm"><span class="w-2 h-2 bg-emerald-500 rounded-full"></span><span class="text-xs sm:text-sm font-medium text-gray-700">Social Media</span></div>
+            <div class="flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 bg-white border border-gray-200 rounded-lg shadow-sm"><span class="w-2 h-2 bg-emerald-500 rounded-full"></span><span class="text-xs sm:text-sm font-medium text-gray-700">Google Sheets</span></div>
+            <div class="flex items-center gap-2 px-3 sm:px-4 py-1.5 sm:py-2 bg-white border border-gray-200 rounded-lg shadow-sm"><span class="w-2 h-2 bg-emerald-500 rounded-full"></span><span class="text-xs sm:text-sm font-medium text-gray-700">Custom APIs</span></div>
+        </div>
+        <!-- Integration Cards Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 sm:gap-4">
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-green-500 rounded-lg flex items-center justify-center text-white text-sm">💬</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-green-100 text-green-700">● Live</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">WhatsApp</h4></div>
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white text-sm">📘</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-green-100 text-green-700">● Live</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">Facebook</h4></div>
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-pink-500 rounded-lg flex items-center justify-center text-white text-sm">📷</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-green-100 text-green-700">● Live</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">Instagram</h4></div>
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-blue-700 rounded-lg flex items-center justify-center text-white text-sm">💼</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-gray-100 text-gray-500">● Setup</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">LinkedIn</h4></div>
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-green-600 rounded-lg flex items-center justify-center text-white text-sm">📊</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-green-100 text-green-700">● Live</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">Google Sheets</h4></div>
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-blue-500 rounded-lg flex items-center justify-center text-white text-sm">🏢</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-green-100 text-green-700">● Live</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">Google Biz</h4></div>
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-red-600 rounded-lg flex items-center justify-center text-white text-sm">▶️</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-gray-100 text-gray-500">● Setup</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">YouTube</h4></div>
+            <div class="bg-white rounded-xl p-3 sm:p-4 border border-gray-200 hover:shadow-md transition-shadow"><div class="flex items-center justify-between mb-2"><div class="w-8 h-8 sm:w-10 sm:h-10 bg-gray-400 rounded-lg flex items-center justify-center text-white text-sm">🔗</div><span class="text-[10px] sm:text-xs px-1.5 sm:px-2 py-0.5 rounded-full bg-gray-100 text-gray-500">● Setup</span></div><h4 class="text-xs sm:text-sm font-semibold text-gray-900">Custom API</h4></div>
+        </div>
+    </div>
+</section>
+
+<!-- USE CASES -->
+<section class="py-16 sm:py-24 bg-gradient-to-br from-gray-900 via-emerald-950 to-gray-900 relative overflow-hidden">
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-8 sm:mb-12">
+            <span class="inline-block text-emerald-400 font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4">Use Cases</span>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 sm:mb-6">Explore WAOS <span class="text-emerald-400">use cases</span></h2>
+            <p class="text-sm sm:text-base md:text-lg text-gray-400 max-w-3xl mx-auto">How businesses use WAOS across sales, marketing, and support.</p>
+        </div>
+        <!-- Scrollable Tabs -->
+        <div class="tabs-scroll mb-8 sm:mb-12 justify-start sm:justify-center">
+            <button onclick="showUseCase('marketing')" id="uc-tab-marketing" class="usecase-tab flex flex-col items-start px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all min-w-[160px] sm:min-w-[200px] text-left bg-emerald-600/20 border-emerald-500">
+                <div class="flex items-center gap-2 mb-1"><svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg><span class="text-xs sm:text-sm font-semibold text-white">Marketing</span></div>
+                <span class="text-[10px] sm:text-xs text-emerald-300">Acquire leads</span>
+            </button>
+            <button onclick="showUseCase('sales')" id="uc-tab-sales" class="usecase-tab flex flex-col items-start px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all min-w-[160px] sm:min-w-[200px] text-left bg-white/5 border-white/10">
+                <div class="flex items-center gap-2 mb-1"><svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg><span class="text-xs sm:text-sm font-semibold text-gray-300">Sales</span></div>
+                <span class="text-[10px] sm:text-xs text-gray-500">Boost conversions</span>
+            </button>
+            <button onclick="showUseCase('support')" id="uc-tab-support" class="usecase-tab flex flex-col items-start px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all min-w-[160px] sm:min-w-[200px] text-left bg-white/5 border-white/10">
+                <div class="flex items-center gap-2 mb-1"><svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"></path></svg><span class="text-xs sm:text-sm font-semibold text-gray-300">Support</span></div>
+                <span class="text-[10px] sm:text-xs text-gray-500">AI support</span>
+            </button>
+            <button onclick="showUseCase('automation')" id="uc-tab-automation" class="usecase-tab flex flex-col items-start px-4 sm:px-6 py-3 sm:py-4 rounded-xl sm:rounded-2xl border transition-all min-w-[160px] sm:min-w-[200px] text-left bg-white/5 border-white/10">
+                <div class="flex items-center gap-2 mb-1"><svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg><span class="text-xs sm:text-sm font-semibold text-gray-300">Automation</span></div>
+                <span class="text-[10px] sm:text-xs text-gray-500">Smart workflows</span>
+            </button>
+        </div>
+        <!-- Use Case Content -->
+        <div class="bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm rounded-2xl sm:rounded-3xl border border-white/10 p-5 sm:p-8 lg:p-12">
+            <span id="uc-badge" class="text-emerald-400 text-xs sm:text-sm font-semibold uppercase tracking-wider mb-3 block">WAOS for Marketing</span>
+            <h3 id="uc-title" class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-4 sm:mb-6 leading-tight">Acquire Leads and <span class="text-emerald-400">Qualify Them Easily</span></h3>
+            <p id="uc-desc" class="text-sm sm:text-base text-gray-300 leading-relaxed mb-6 sm:mb-8">Transform your marketing with WhatsApp Business API. Capture leads from Meta Ads, send broadcast campaigns to thousands, and let chatbots engage prospects 24/7.</p>
+            <ul id="uc-highlights" class="space-y-2 sm:space-y-3 mb-6 sm:mb-8">
+                <li class="flex items-center gap-2 sm:gap-3 text-gray-300 text-sm sm:text-base"><div class="w-2 h-2 bg-emerald-500 rounded-full flex-shrink-0"></div>Multi-channel lead capture</li>
+                <li class="flex items-center gap-2 sm:gap-3 text-gray-300 text-sm sm:text-base"><div class="w-2 h-2 bg-emerald-500 rounded-full flex-shrink-0"></div>Broadcast to thousands</li>
+                <li class="flex items-center gap-2 sm:gap-3 text-gray-300 text-sm sm:text-base"><div class="w-2 h-2 bg-emerald-500 rounded-full flex-shrink-0"></div>AI-powered qualification</li>
+                <li class="flex items-center gap-2 sm:gap-3 text-gray-300 text-sm sm:text-base"><div class="w-2 h-2 bg-emerald-500 rounded-full flex-shrink-0"></div>Automated follow-ups</li>
+            </ul>
+            <a href="#contact" class="inline-flex items-center gap-2 text-emerald-400 font-semibold text-sm sm:text-base">Learn more <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg></a>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10 sm:mb-16">
+            <span class="inline-block text-emerald-600 font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4">Testimonials</span>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4 sm:mb-6">Loved by Businesses</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+            <div class="p-5 sm:p-8 rounded-2xl sm:rounded-3xl bg-gray-50 border border-gray-100">
+                <svg class="w-8 h-8 sm:w-10 sm:h-10 text-emerald-200 mb-3 sm:mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                <p class="text-gray-700 leading-relaxed mb-4 sm:mb-6 text-sm sm:text-base lg:text-lg">"WAOS transformed our customer support. Response time dropped by 70%!"</p>
+                <div class="flex items-center gap-3 sm:gap-4">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white font-bold text-sm sm:text-base">SJ</div>
+                    <div><p class="text-gray-900 font-semibold text-sm sm:text-base">Sarah Johnson</p><p class="text-emerald-600 text-xs sm:text-sm">CEO, TechStart</p></div>
+                </div>
+            </div>
+            <div class="p-5 sm:p-8 rounded-2xl sm:rounded-3xl bg-gray-50 border border-gray-100">
+                <svg class="w-8 h-8 sm:w-10 sm:h-10 text-emerald-200 mb-3 sm:mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                <p class="text-gray-700 leading-relaxed mb-4 sm:mb-6 text-sm sm:text-base lg:text-lg">"Bulk messaging helped us reach 50,000 customers. ROI increased by 300%."</p>
+                <div class="flex items-center gap-3 sm:gap-4">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white font-bold text-sm sm:text-base">MC</div>
+                    <div><p class="text-gray-900 font-semibold text-sm sm:text-base">Michael Chen</p><p class="text-emerald-600 text-xs sm:text-sm">Marketing, GrowthHub</p></div>
+                </div>
+            </div>
+            <div class="p-5 sm:p-8 rounded-2xl sm:rounded-3xl bg-gray-50 border border-gray-100">
+                <svg class="w-8 h-8 sm:w-10 sm:h-10 text-emerald-200 mb-3 sm:mb-4" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+                <p class="text-gray-700 leading-relaxed mb-4 sm:mb-6 text-sm sm:text-base lg:text-lg">"The free website was a game-changer for our small business!"</p>
+                <div class="flex items-center gap-3 sm:gap-4">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white font-bold text-sm sm:text-base">ER</div>
+                    <div><p class="text-gray-900 font-semibold text-sm sm:text-base">Emily Rodriguez</p><p class="text-emerald-600 text-xs sm:text-sm">Founder, LocalShop</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
